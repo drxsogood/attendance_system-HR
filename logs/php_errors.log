@@ -1,0 +1,49 @@
+[08-Dec-2025 21:31:17 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:401
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(388): embedSignatureWithTCPDF('uploads/request...', 'uploads/signatu...', 24, 283, 100, 50, 'uploads/request...')
+#1 C:\xampp\htdocs\attendance_system\view_document.php(337): embedSignatureWithFPDI('uploads/request...', 'uploads/signatu...', 24, 283, 100, 50, 'uploads/request...')
+#2 C:\xampp\htdocs\attendance_system\view_document.php(214): embedSignatureOnPDF('uploads/request...', 'uploads/signatu...', 24, 283, 100, 50, 'uploads/request...')
+#3 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 401
+[09-Dec-2025 16:07:24 Europe/Berlin] PHP Warning:  file_get_contents(uploads/signatures/temp_sig_1765292844.png): Failed to open stream: No such file or directory in C:\xampp\htdocs\attendance_system\view_document.php on line 502
+[09-Dec-2025 16:29:49 Europe/Berlin] FPDI PDF Embedding Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 16:29:49 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(219): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(159): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 18, 285, 80, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 16:29:49 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:298
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(285): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 18, 285, 80, 40, 'uploads/request...', Array, Array)
+#1 C:\xampp\htdocs\attendance_system\view_document.php(159): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 18, 285, 80, 40, 'uploads/request...', Array, Array)
+#2 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 298
+[09-Dec-2025 16:41:53 Europe/Berlin] FPDI Error: FPDI class not found. Make sure FPDI is installed via composer.
+[09-Dec-2025 16:41:53 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\view_document.php(153): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 9, 287, 80, 40, 'uploads/request...', Array, Array)
+#1 {main}
+[09-Dec-2025 16:41:53 Europe/Berlin] TCPDF Error: TCPDF class not found. Make sure TCPDF is installed.
+[09-Dec-2025 16:41:53 Europe/Berlin] TCPDF Stack trace: #0 C:\xampp\htdocs\attendance_system\view_document.php(157): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 9, 287, 80, 40, 'uploads/request...', Array, Array)
+#1 {main}
+[09-Dec-2025 16:47:52 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 16:47:52 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(227): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(156): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 11, 283, 80, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 16:47:53 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:312
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(160): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 11, 283, 80, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 312

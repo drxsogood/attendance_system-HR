@@ -1,0 +1,419 @@
+[09-Dec-2025 18:05:30 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 18:05:30 Europe/Berlin] Request ID: 21
+[09-Dec-2025 18:05:30 Europe/Berlin] User ID: 1
+[09-Dec-2025 18:05:30 Europe/Berlin] Position: X=12, Y=299, W=106, H=40
+[09-Dec-2025 18:05:30 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765299930.png
+[09-Dec-2025 18:05:30 Europe/Berlin] Original document: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:05:30 Europe/Berlin] File extension: pdf
+[09-Dec-2025 18:05:30 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-8494_1765295238_signed_1765299930.pdf
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 18:05:30 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 18:05:30 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(309): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(208): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 18:05:30 Europe/Berlin] FPDI method result: FAILED
+[09-Dec-2025 18:05:30 Europe/Berlin] Trying TCPDF method...
+[09-Dec-2025 18:05:30 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 18:05:30 Europe/Berlin] TCPDF: Creating instance
+[09-Dec-2025 18:05:30 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:429
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(215): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 429
+[09-Dec-2025 18:05:43 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 18:05:43 Europe/Berlin] Request ID: 21
+[09-Dec-2025 18:05:43 Europe/Berlin] User ID: 1
+[09-Dec-2025 18:05:43 Europe/Berlin] Position: X=12, Y=299, W=106, H=40
+[09-Dec-2025 18:05:43 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765299943.png
+[09-Dec-2025 18:05:43 Europe/Berlin] Original document: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:05:43 Europe/Berlin] File extension: pdf
+[09-Dec-2025 18:05:43 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-8494_1765295238_signed_1765299943.pdf
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 18:05:43 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 18:05:43 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(309): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(208): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 18:05:43 Europe/Berlin] FPDI method result: FAILED
+[09-Dec-2025 18:05:43 Europe/Berlin] Trying TCPDF method...
+[09-Dec-2025 18:05:43 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 18:05:43 Europe/Berlin] TCPDF: Creating instance
+[09-Dec-2025 18:05:43 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:429
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(215): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 429
+[09-Dec-2025 18:06:12 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 18:06:12 Europe/Berlin] Request ID: 21
+[09-Dec-2025 18:06:12 Europe/Berlin] User ID: 1
+[09-Dec-2025 18:06:12 Europe/Berlin] Position: X=12, Y=299, W=106, H=40
+[09-Dec-2025 18:06:12 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765299972.png
+[09-Dec-2025 18:06:12 Europe/Berlin] Original document: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:06:12 Europe/Berlin] File extension: pdf
+[09-Dec-2025 18:06:12 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-8494_1765295238_signed_1765299972.pdf
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 18:06:12 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 18:06:12 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(309): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(208): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 18:06:12 Europe/Berlin] FPDI method result: FAILED
+[09-Dec-2025 18:06:12 Europe/Berlin] Trying TCPDF method...
+[09-Dec-2025 18:06:12 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 18:06:12 Europe/Berlin] TCPDF: Creating instance
+[09-Dec-2025 18:06:12 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:429
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(215): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 12, 299, 106, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 429
+[09-Dec-2025 18:58:51 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 18:58:51 Europe/Berlin] Request ID: 21
+[09-Dec-2025 18:58:51 Europe/Berlin] User ID: 1
+[09-Dec-2025 18:58:51 Europe/Berlin] Position: X=15, Y=285, W=88, H=40
+[09-Dec-2025 18:58:51 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765303131.png
+[09-Dec-2025 18:58:51 Europe/Berlin] Original document: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:58:51 Europe/Berlin] File extension: pdf
+[09-Dec-2025 18:58:51 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-8494_1765295238_signed_1765303131.pdf
+[09-Dec-2025 18:58:51 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:58:51 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 18:58:52 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 18:58:52 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(359): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(244): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 15, 285, 88, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 18:58:52 Europe/Berlin] FPDI method result: FAILED
+[09-Dec-2025 18:58:52 Europe/Berlin] Trying TCPDF method...
+[09-Dec-2025 18:58:52 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 18:58:52 Europe/Berlin] TCPDF: Creating instance
+[09-Dec-2025 18:58:52 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:479
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(251): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 15, 285, 88, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 479
+[09-Dec-2025 19:03:41 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:03:41 Europe/Berlin] Request ID: 21
+[09-Dec-2025 19:03:41 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:03:41 Europe/Berlin] Position: X=15, Y=285, W=88, H=40
+[09-Dec-2025 19:03:41 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765303421.png
+[09-Dec-2025 19:03:41 Europe/Berlin] Original document: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 19:03:41 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:03:41 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-8494_1765295238_signed_1765303421.pdf
+[09-Dec-2025 19:03:41 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 19:03:41 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:03:41 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:03:41 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-8494_1765295238.pdf
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI Error: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI Stack trace: #0 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(209): setasign\Fpdi\PdfParser\CrossReference\CrossReference->initReaderInstance(Object(setasign\Fpdi\PdfParser\Type\PdfIndirectObject))
+#1 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\CrossReference\CrossReference.php(67): setasign\Fpdi\PdfParser\CrossReference\CrossReference->readXref(577603)
+#2 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(158): setasign\Fpdi\PdfParser\CrossReference\CrossReference->__construct(Object(setasign\Fpdi\PdfParser\PdfParser), 0)
+#3 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(206): setasign\Fpdi\PdfParser\PdfParser->getCrossReference()
+#4 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfParser\PdfParser.php(182): setasign\Fpdi\PdfParser\PdfParser->getCatalog()
+#5 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\PdfReader\PdfReader.php(84): setasign\Fpdi\PdfParser\PdfParser->getPdfVersion()
+#6 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(237): setasign\Fpdi\PdfReader\PdfReader->getPdfVersion()
+#7 C:\xampp\htdocs\attendance_system\vendor\setasign\fpdi\src\FpdiTrait.php(216): setasign\Fpdi\Fpdi->setSourceFileWithParserParams('uploads/request...')
+#8 C:\xampp\htdocs\attendance_system\view_document.php(359): setasign\Fpdi\Fpdi->setSourceFile('uploads/request...')
+#9 C:\xampp\htdocs\attendance_system\view_document.php(244): embedSignatureIntoPDFWithFPDI('uploads/request...', 'uploads/signatu...', 15, 285, 88, 40, 'uploads/request...', Array, Array)
+#10 {main}
+[09-Dec-2025 19:03:41 Europe/Berlin] FPDI method result: FAILED
+[09-Dec-2025 19:03:41 Europe/Berlin] Trying TCPDF method...
+[09-Dec-2025 19:03:41 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 19:03:41 Europe/Berlin] TCPDF: Creating instance
+[09-Dec-2025 19:03:41 Europe/Berlin] PHP Fatal error:  Uncaught Error: Call to undefined method TCPDF::setSourceFile() in C:\xampp\htdocs\attendance_system\view_document.php:479
+Stack trace:
+#0 C:\xampp\htdocs\attendance_system\view_document.php(251): embedSignatureIntoPDFWithTCPDF('uploads/request...', 'uploads/signatu...', 15, 285, 88, 40, 'uploads/request...', Array, Array)
+#1 {main}
+  thrown in C:\xampp\htdocs\attendance_system\view_document.php on line 479
+[09-Dec-2025 19:06:25 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:06:25 Europe/Berlin] Request ID: 22
+[09-Dec-2025 19:06:25 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:06:25 Europe/Berlin] Position: X=154, Y=328, W=124, H=63
+[09-Dec-2025 19:06:25 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765303585.png
+[09-Dec-2025 19:06:25 Europe/Berlin] Original document: uploads/requests/REQ-20251209-5081_1765303544.pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-5081_1765303544_signed_1765303585.pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-5081_1765303544.pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:06:25 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:06:25 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-5081_1765303544.pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Page count: 4
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Page 2 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Page 3 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Page 4 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Signature position - X: 115.5 pt, Y: 36.95 pt, W: 93 pt, H: 47.25 pt
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765303585.png
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-5081_1765303544_signed_1765303585.pdf
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI: Output file exists: YES, Size: 212590 bytes
+[09-Dec-2025 19:06:25 Europe/Berlin] FPDI method result: SUCCESS
+[09-Dec-2025 19:06:25 Europe/Berlin] PHP Warning:  Undefined variable $title in C:\xampp\htdocs\attendance_system\view_document.php on line 289
+[09-Dec-2025 19:13:34 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:13:34 Europe/Berlin] Request ID: 23
+[09-Dec-2025 19:13:34 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:13:34 Europe/Berlin] Position: X=175, Y=342, W=101, H=55
+[09-Dec-2025 19:13:34 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765304014.png
+[09-Dec-2025 19:13:34 Europe/Berlin] Original document: uploads/requests/REQ-20251209-5343_1765303959.pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-5343_1765303959_signed_1765304014.pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-5343_1765303959.pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:13:34 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:13:34 Europe/Berlin] Trying FPDI method...
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-5343_1765303959.pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Page count: 1
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Signature position - X: 131.25 pt, Y: 32.45 pt, W: 75.75 pt, H: 41.25 pt
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765304014.png
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-5343_1765303959_signed_1765304014.pdf
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI: Output file exists: YES, Size: 89449 bytes
+[09-Dec-2025 19:13:34 Europe/Berlin] FPDI method result: SUCCESS
+[09-Dec-2025 19:13:34 Europe/Berlin] PHP Warning:  Undefined variable $title in C:\xampp\htdocs\attendance_system\view_document.php on line 289
+[09-Dec-2025 19:34:18 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:34:18 Europe/Berlin] Request ID: 24
+[09-Dec-2025 19:34:18 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:34:18 Europe/Berlin] Position: X=169, Y=310, W=94, H=47
+[09-Dec-2025 19:34:18 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765305258.png
+[09-Dec-2025 19:34:18 Europe/Berlin] Original document: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:34:18 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:34:18 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-2312_1765305047_signed_1765305258.pdf
+[09-Dec-2025 19:34:18 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:34:18 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:34:18 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF found
+[09-Dec-2025 19:34:18 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:34:18 Europe/Berlin] Trying TCPDF method first...
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF: Creating instance with dimensions: 210mm x 297mm
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF: Signature position - X: 44.714527 mm, Y: 202.543869 mm, W: 24.870802 mm, H: 12.435401 mm
+[09-Dec-2025 19:34:18 Europe/Berlin] TCPDF: Adding signature image
+[09-Dec-2025 19:34:19 Europe/Berlin] TCPDF: Saving to output path: uploads/requests/REQ-20251209-2312_1765305047_signed_1765305258.pdf
+[09-Dec-2025 19:34:19 Europe/Berlin] PHP Warning:  fopen(): Remote host file access not supported, file://uploads/requests/REQ-20251209-2312_1765305047_signed_1765305258.pdf in C:\xampp\htdocs\attendance_system\vendor\tecnickcom\tcpdf\include\tcpdf_static.php on line 1839
+[09-Dec-2025 19:34:19 Europe/Berlin] PHP Warning:  fopen(file://uploads/requests/REQ-20251209-2312_1765305047_signed_1765305258.pdf): Failed to open stream: no suitable wrapper could be found in C:\xampp\htdocs\attendance_system\vendor\tecnickcom\tcpdf\include\tcpdf_static.php on line 1839
+[09-Dec-2025 19:35:59 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:35:59 Europe/Berlin] Request ID: 24
+[09-Dec-2025 19:35:59 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:35:59 Europe/Berlin] Position: X=169, Y=310, W=94, H=47
+[09-Dec-2025 19:35:59 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765305359.png
+[09-Dec-2025 19:35:59 Europe/Berlin] Original document: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:35:59 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:35:59 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-2312_1765305047_signed_1765305359.pdf
+[09-Dec-2025 19:35:59 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:35:59 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:35:59 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF found
+[09-Dec-2025 19:35:59 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:35:59 Europe/Berlin] Trying TCPDF method first...
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF: Creating instance with dimensions: 210mm x 297mm
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF: Signature position - X: 44.714527 mm, Y: 202.543869 mm, W: 24.870802 mm, H: 12.435401 mm
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF: Adding signature image
+[09-Dec-2025 19:35:59 Europe/Berlin] TCPDF: Saving to output path: uploads/requests/REQ-20251209-2312_1765305047_signed_1765305359.pdf
+[09-Dec-2025 19:35:59 Europe/Berlin] PHP Warning:  fopen(): Remote host file access not supported, file://uploads/requests/REQ-20251209-2312_1765305047_signed_1765305359.pdf in C:\xampp\htdocs\attendance_system\vendor\tecnickcom\tcpdf\include\tcpdf_static.php on line 1839
+[09-Dec-2025 19:35:59 Europe/Berlin] PHP Warning:  fopen(file://uploads/requests/REQ-20251209-2312_1765305047_signed_1765305359.pdf): Failed to open stream: no suitable wrapper could be found in C:\xampp\htdocs\attendance_system\vendor\tecnickcom\tcpdf\include\tcpdf_static.php on line 1839
+[09-Dec-2025 19:57:43 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 19:57:43 Europe/Berlin] Request ID: 24
+[09-Dec-2025 19:57:43 Europe/Berlin] User ID: 1
+[09-Dec-2025 19:57:43 Europe/Berlin] Position: X=180, Y=347, W=91, H=40
+[09-Dec-2025 19:57:43 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765306663.png
+[09-Dec-2025 19:57:43 Europe/Berlin] Original document: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:57:43 Europe/Berlin] File extension: pdf
+[09-Dec-2025 19:57:43 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-2312_1765305047_signed_1765306663.pdf
+[09-Dec-2025 19:57:43 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-2312_1765305047.pdf
+[09-Dec-2025 19:57:43 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 19:57:43 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF found
+[09-Dec-2025 19:57:43 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 19:57:43 Europe/Berlin] Trying TCPDF method first...
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Starting PDF processing
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Creating instance with dimensions: 210mm x 297mm
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Signature position - X: 47.62494 mm, Y: 194.606379 mm, W: 24.077053 mm, H: 10.58332 mm
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Adding signature image
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Saving to output path: uploads/requests/REQ-20251209-2312_1765305047_signed_1765306663.pdf
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF: Output file exists: YES, Size: 25669 bytes
+[09-Dec-2025 19:57:43 Europe/Berlin] TCPDF method result: SUCCESS
+[09-Dec-2025 20:17:49 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 20:17:49 Europe/Berlin] Request ID: 25
+[09-Dec-2025 20:17:49 Europe/Berlin] User ID: 1
+[09-Dec-2025 20:17:49 Europe/Berlin] Position: X=173, Y=345, W=80, H=40
+[09-Dec-2025 20:17:49 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765307869.png
+[09-Dec-2025 20:17:49 Europe/Berlin] Original document: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] File extension: pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-1012_1765307286_signed_1765307869.pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 20:17:49 Europe/Berlin] TCPDF found
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 20:17:49 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 20:17:49 Europe/Berlin] Trying FPDI method first (proper PDF embedding)...
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Page count: 1
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Signature position - X: 129.75 pt, Y: 41.45 pt, W: 60 pt, H: 30 pt
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765307869.png
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-1012_1765307286_signed_1765307869.pdf
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI: Output file exists: YES, Size: 89448 bytes
+[09-Dec-2025 20:17:49 Europe/Berlin] FPDI method result: SUCCESS
+[09-Dec-2025 20:17:49 Europe/Berlin] Database update error: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[09-Dec-2025 20:17:49 Europe/Berlin] Error in save_document_with_signature: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+[09-Dec-2025 20:17:49 Europe/Berlin] Stack trace: #0 C:\xampp\htdocs\attendance_system\view_document.php(670): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\attendance_system\view_document.php(301): updateDocumentRecord(Object(PDO), 25, 1, 'uploads/signatu...', 'REQ-20251209-10...', Array, Array, Array)
+#2 {main}
+2025-12-09 20:17:49 - Error in save_document_with_signature: SQLSTATE[HY093]: Invalid parameter number: parameter was not defined
+#0 C:\xampp\htdocs\attendance_system\view_document.php(670): PDOStatement->execute(Array)
+#1 C:\xampp\htdocs\attendance_system\view_document.php(301): updateDocumentRecord(Object(PDO), 25, 1, 'uploads/signatu...', 'REQ-20251209-10...', Array, Array, Array)
+#2 {main}
+
+[09-Dec-2025 20:20:01 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 20:20:01 Europe/Berlin] Request ID: 25
+[09-Dec-2025 20:20:01 Europe/Berlin] User ID: 1
+[09-Dec-2025 20:20:01 Europe/Berlin] Position: X=168, Y=347, W=113, H=46
+[09-Dec-2025 20:20:01 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765308001.png
+[09-Dec-2025 20:20:01 Europe/Berlin] Original document: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] File extension: pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-1012_1765307286_signed_1765308001.pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 20:20:01 Europe/Berlin] TCPDF found
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 20:20:01 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 20:20:01 Europe/Berlin] Trying FPDI method first (proper PDF embedding)...
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-1012_1765307286.pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Page count: 1
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Signature position - X: 126 pt, Y: 35.45 pt, W: 84.75 pt, H: 34.5 pt
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765308001.png
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-1012_1765307286_signed_1765308001.pdf
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI: Output file exists: YES, Size: 89447 bytes
+[09-Dec-2025 20:20:01 Europe/Berlin] FPDI method result: SUCCESS
+[09-Dec-2025 20:52:28 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 20:52:28 Europe/Berlin] Request ID: 26
+[09-Dec-2025 20:52:28 Europe/Berlin] User ID: 1
+[09-Dec-2025 20:52:28 Europe/Berlin] Position: X=175, Y=345, W=85, H=40
+[09-Dec-2025 20:52:28 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765309948.png
+[09-Dec-2025 20:52:28 Europe/Berlin] Original document: uploads/requests/REQ-20251209-3399_1765309791.pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] File extension: pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-3399_1765309791_signed_1765309948.pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-3399_1765309791.pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 20:52:28 Europe/Berlin] TCPDF found
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 20:52:28 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 20:52:28 Europe/Berlin] Trying FPDI method first (proper PDF embedding)...
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-3399_1765309791.pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Page count: 1
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Signature position - X: 131.25 pt, Y: 41.45 pt, W: 63.75 pt, H: 30 pt
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765309948.png
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-3399_1765309791_signed_1765309948.pdf
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI: Output file exists: YES, Size: 89448 bytes
+[09-Dec-2025 20:52:28 Europe/Berlin] FPDI method result: SUCCESS
+[09-Dec-2025 20:56:34 Europe/Berlin] === PDF Signing Process Started ===
+[09-Dec-2025 20:56:34 Europe/Berlin] Request ID: 27
+[09-Dec-2025 20:56:34 Europe/Berlin] User ID: 1
+[09-Dec-2025 20:56:34 Europe/Berlin] Position: X=175, Y=345, W=85, H=50
+[09-Dec-2025 20:56:34 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765310194.png
+[09-Dec-2025 20:56:34 Europe/Berlin] Original document: uploads/requests/REQ-20251209-5060_1765310105.pdf
+[09-Dec-2025 20:56:34 Europe/Berlin] File extension: pdf
+[09-Dec-2025 20:56:34 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251209-5060_1765310105_signed_1765310194.pdf
+[09-Dec-2025 20:56:34 Europe/Berlin] Working document path: uploads/requests/REQ-20251209-5060_1765310105.pdf
+[09-Dec-2025 20:56:34 Europe/Berlin] Converted from office format: NO
+[09-Dec-2025 20:56:34 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[09-Dec-2025 20:56:35 Europe/Berlin] TCPDF found
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI available: YES
+[09-Dec-2025 20:56:35 Europe/Berlin] TCPDF available: YES
+[09-Dec-2025 20:56:35 Europe/Berlin] Trying FPDI method first (proper PDF embedding)...
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251209-5060_1765310105.pdf
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Instance created
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Page count: 1
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Signature position - X: 131.25 pt, Y: 33.95 pt, W: 63.75 pt, H: 37.5 pt
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765310194.png
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251209-5060_1765310105_signed_1765310194.pdf
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI: Output file exists: YES, Size: 89448 bytes
+[09-Dec-2025 20:56:35 Europe/Berlin] FPDI method result: SUCCESS
+[11-Dec-2025 10:03:07 Europe/Berlin] === PDF Signing Process Started ===
+[11-Dec-2025 10:03:07 Europe/Berlin] Request ID: 1
+[11-Dec-2025 10:03:07 Europe/Berlin] User ID: 1
+[11-Dec-2025 10:03:07 Europe/Berlin] Position: X=175, Y=350, W=85, H=40
+[11-Dec-2025 10:03:07 Europe/Berlin] Saving temp signature to: uploads/signatures/temp_sig_1765443787.png
+[11-Dec-2025 10:03:07 Europe/Berlin] Original document: uploads/requests/REQ-20251211-1064_1765442890.pdf
+[11-Dec-2025 10:03:07 Europe/Berlin] File extension: pdf
+[11-Dec-2025 10:03:07 Europe/Berlin] Processing as PDF, output: uploads/requests/REQ-20251211-1064_1765442890_signed_1765443787.pdf
+[11-Dec-2025 10:03:07 Europe/Berlin] Working document path: uploads/requests/REQ-20251211-1064_1765442890.pdf
+[11-Dec-2025 10:03:07 Europe/Berlin] Converted from office format: NO
+[11-Dec-2025 10:03:07 Europe/Berlin] FPDI found via setasign\Fpdi\Fpdi
+[11-Dec-2025 10:03:07 Europe/Berlin] TCPDF found
+[11-Dec-2025 10:03:07 Europe/Berlin] FPDI available: YES
+[11-Dec-2025 10:03:07 Europe/Berlin] TCPDF available: YES
+[11-Dec-2025 10:03:07 Europe/Berlin] Trying FPDI method first (proper PDF embedding)...
+[11-Dec-2025 10:03:07 Europe/Berlin] FPDI: Starting PDF processing for: uploads/requests/REQ-20251211-1064_1765442890.pdf
+[11-Dec-2025 10:03:07 Europe/Berlin] FPDI: Instance created
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Page count: 1
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Page 1 size - Width: 215.9, Height: 330.2
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Signature position - X: 131.25 pt, Y: 37.7 pt, W: 63.75 pt, H: 30 pt
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Adding signature image from: uploads/signatures/temp_sig_1765443787.png
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Saving to output path: uploads/requests/REQ-20251211-1064_1765442890_signed_1765443787.pdf
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI: Output file exists: YES, Size: 67449 bytes
+[11-Dec-2025 10:03:08 Europe/Berlin] FPDI method result: SUCCESS

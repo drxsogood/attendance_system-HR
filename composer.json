@@ -1,0 +1,13 @@
+{
+    "description": "Attendance Management System",
+    "require": {
+        "php": ">=7.4",
+        "mpdf/mpdf": "^8.0",
+        "setasign/fpdi": "^2.6",
+        "tecnickcom/tcpdf": "^6.10",
+        "setasign/fpdf": "^1.8",
+        "phpoffice/phpword": "^1.0",
+        "phpoffice/phpspreadsheet": "^1.29",
+        "dompdf/dompdf": "^2.0"
+    }
+}

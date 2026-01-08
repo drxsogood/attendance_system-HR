@@ -1,0 +1,140 @@
+[2025-12-08 19:31:08] === Starting signature save process ===
+[2025-12-08 19:31:08] Received data: position_x=21, position_y=162, width=100, height=60
+[2025-12-08 19:31:08] Signature data length: 44322
+[2025-12-08 19:31:08] Base64 decoded successfully, length: 33225
+[2025-12-08 19:31:08] Signatures directory already exists
+[2025-12-08 19:31:08] Saving temporary signature to: uploads/signatures/temp_sig_1765218668.png
+[2025-12-08 19:31:08] Temporary signature saved successfully: 33225 bytes
+[2025-12-08 19:31:08] Original document path: uploads/requests/REQ-20251208-4301_1765217359.pdf
+[2025-12-08 19:31:08] File extension: pdf
+[2025-12-08 19:31:08] Original document exists and is readable
+[2025-12-08 19:31:08] GD extension is loaded
+[2025-12-08 19:31:08] Processing as PDF file - creating signed image version
+[2025-12-08 19:31:08] Creating signed image at: uploads/requests/REQ-20251208-4301_1765217359_signed_1765218668.png
+[2025-12-08 19:31:08] Successfully created signed image version
+[2025-12-08 19:31:08] Copying signature to permanent location: uploads/signatures/sig_5_1765218668.png
+[2025-12-08 19:31:08] Signature copied successfully
+[2025-12-08 19:31:08] e_signature column exists, updating record
+[2025-12-08 19:31:08] Database updated successfully
+[2025-12-08 19:31:08] Notification sent to employee
+[2025-12-08 19:31:08] Temporary signature cleaned up
+[2025-12-08 19:44:08] === Starting signature save process ===
+[2025-12-08 19:44:08] Received data: position_x=14, position_y=158, width=100, height=50
+[2025-12-08 19:44:08] Signature data length: 44322
+[2025-12-08 19:44:08] Base64 decoded successfully, length: 33225
+[2025-12-08 19:44:08] Signatures directory already exists
+[2025-12-08 19:44:08] Saving temporary signature to: uploads/signatures/temp_sig_1765219448.png
+[2025-12-08 19:44:08] Temporary signature saved successfully: 33225 bytes
+[2025-12-08 19:44:08] Original document path: uploads/requests/REQ-20251208-5600_1765218847.pdf
+[2025-12-08 19:44:08] File extension: pdf
+[2025-12-08 19:44:08] Original document exists and is readable
+[2025-12-08 19:44:08] GD extension is loaded
+[2025-12-08 19:44:08] Processing as PDF file
+[2025-12-08 19:44:08] Creating signed PDF at: uploads/requests/REQ-20251208-5600_1765218847_signed_1765219448.pdf
+[2025-12-08 19:55:25] === Starting signature save process ===
+[2025-12-08 19:55:25] Received data: position_x=24, position_y=251, width=100, height=50
+[2025-12-08 19:55:25] Base64 decoded successfully
+[2025-12-08 19:55:25] Saving temporary signature to: uploads/signatures/temp_sig_1765220125.png
+[2025-12-08 19:55:25] Temporary signature saved successfully
+[2025-12-08 19:55:25] Original document path: uploads/requests/REQ-20251208-5600_1765218847.pdf
+[2025-12-08 19:55:25] File extension: pdf
+[2025-12-08 19:55:25] Original document exists and is readable
+[2025-12-08 19:55:25] GD extension is loaded
+[2025-12-08 19:55:25] Processing as PDF file
+[2025-12-08 19:55:25] Creating signed image at: uploads/requests/REQ-20251208-5600_1765218847_signed_1765220125.png
+[2025-12-08 19:55:25] Successfully created signed image version
+[2025-12-08 19:55:25] Signature copied successfully
+[2025-12-08 19:55:25] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'signed_document' in 'field list'
+[2025-12-08 19:56:07] === Starting signature save process ===
+[2025-12-08 19:56:07] Received data: position_x=24, position_y=251, width=100, height=50
+[2025-12-08 19:56:07] Base64 decoded successfully
+[2025-12-08 19:56:07] Saving temporary signature to: uploads/signatures/temp_sig_1765220167.png
+[2025-12-08 19:56:07] Temporary signature saved successfully
+[2025-12-08 19:56:07] Original document path: uploads/requests/REQ-20251208-5600_1765218847.pdf
+[2025-12-08 19:56:07] File extension: pdf
+[2025-12-08 19:56:07] Original document exists and is readable
+[2025-12-08 19:56:07] GD extension is loaded
+[2025-12-08 19:56:07] Processing as PDF file
+[2025-12-08 19:56:07] Creating signed image at: uploads/requests/REQ-20251208-5600_1765218847_signed_1765220167.png
+[2025-12-08 19:56:07] Successfully created signed image version
+[2025-12-08 19:56:07] Signature copied successfully
+[2025-12-08 19:56:07] Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'signed_document' in 'field list'
+[2025-12-08 20:12:50] === Starting signature save process ===
+[2025-12-08 20:12:50] Received data: position_x=12, position_y=250, width=111, height=56
+[2025-12-08 20:12:50] Base64 decoded successfully
+[2025-12-08 20:12:50] Saving temporary signature to: uploads/signatures/temp_sig_1765221170.png
+[2025-12-08 20:12:50] Temporary signature saved successfully
+[2025-12-08 20:12:50] Original document path: uploads/requests/REQ-20251208-5600_1765218847.pdf
+[2025-12-08 20:12:50] File extension: pdf
+[2025-12-08 20:12:50] Original document exists and is readable
+[2025-12-08 20:12:50] GD extension is loaded
+[2025-12-08 20:12:50] Processing as PDF file
+[2025-12-08 20:12:50] Creating signed image at: uploads/requests/REQ-20251208-5600_1765218847_signed_1765221170.png
+[2025-12-08 20:12:50] Successfully created signed image version
+[2025-12-08 20:12:50] Signature copied successfully
+[2025-12-08 20:12:50] Database updated successfully
+[2025-12-08 20:12:50] Notification sent to employee
+[2025-12-08 20:12:50] Process completed successfully
+[2025-12-08 20:25:46] === Starting signature save process ===
+[2025-12-08 20:25:46] Received data: position_x=20, position_y=149, width=100, height=50
+[2025-12-08 20:25:46] Base64 decoded successfully
+[2025-12-08 20:25:46] Saving temporary signature to: uploads/signatures/temp_sig_1765221946.png
+[2025-12-08 20:25:46] Temporary signature saved successfully
+[2025-12-08 20:25:46] Original document path: uploads/requests/REQ-20251208-0256_1765221895.pdf
+[2025-12-08 20:25:46] File extension: pdf
+[2025-12-08 20:25:46] Original document exists and is readable
+[2025-12-08 20:25:46] GD extension is loaded
+[2025-12-08 20:25:46] Processing as PDF file - Embedding signature directly into PDF
+[2025-12-08 20:25:46] Creating signed PDF at: uploads/requests/REQ-20251208-0256_1765221895_signed_1765221946.pdf
+[2025-12-08 20:25:46] Successfully created signed PDF with embedded signature
+[2025-12-08 20:25:46] Signature copied successfully
+[2025-12-08 20:25:46] Database updated successfully - Updated supporting_document to signed version
+[2025-12-08 20:25:46] Notification sent to employee
+[2025-12-08 20:25:46] Process completed successfully
+[2025-12-08 20:37:39] === Starting signature save process ===
+[2025-12-08 20:37:39] Received data: position_x=9, position_y=162, width=100, height=50
+[2025-12-08 20:37:39] Base64 decoded successfully
+[2025-12-08 20:37:39] Saving temporary signature to: uploads/signatures/temp_sig_1765222659.png
+[2025-12-08 20:37:39] Temporary signature saved successfully
+[2025-12-08 20:37:39] Original document path: uploads/requests/REQ-20251208-5550_1765222491.pdf
+[2025-12-08 20:37:39] File extension: pdf
+[2025-12-08 20:37:39] Original document exists and is readable
+[2025-12-08 20:37:39] Processing as PDF file - Embedding signature directly into PDF
+[2025-12-08 20:37:39] Creating signed PDF at: uploads/requests/REQ-20251208-5550_1765222491_signed_1765222659.pdf
+[2025-12-08 20:37:39] TCPDF not available, using image fallback
+[2025-12-08 20:37:39] Successfully created signed PDF with embedded signature
+[2025-12-08 20:37:39] Signature copied successfully
+[2025-12-08 20:37:39] Database updated successfully
+[2025-12-08 20:37:39] Notification sent to employee
+[2025-12-08 20:37:39] Process completed successfully
+[2025-12-08 20:46:25] === Starting signature save process ===
+[2025-12-08 20:46:25] Received data: position_x=24, position_y=151, width=100, height=63
+[2025-12-08 20:46:25] Base64 decoded successfully
+[2025-12-08 20:46:25] Saving temporary signature to: uploads/signatures/temp_sig_1765223185.png
+[2025-12-08 20:46:25] Temporary signature saved successfully
+[2025-12-08 20:46:25] Original document path: uploads/requests/REQ-20251208-4639_1765223133.pdf
+[2025-12-08 20:46:25] File extension: pdf
+[2025-12-08 20:46:25] Original document exists and is readable
+[2025-12-08 20:46:25] Processing as PDF file - Embedding signature directly into PDF
+[2025-12-08 20:46:25] Creating signed PDF at: uploads/requests/REQ-20251208-4639_1765223133_signed_1765223185.pdf
+[2025-12-08 20:46:25] TCPDF is available, using TCPDF for PDF signing
+[2025-12-08 20:57:42] === Starting signature save process ===
+[2025-12-08 20:57:42] Received data: position_x=26, position_y=166, width=100, height=50
+[2025-12-08 20:57:42] Base64 decoded successfully
+[2025-12-08 20:57:42] Saving temporary signature to: uploads/signatures/temp_sig_1765223862.png
+[2025-12-08 20:57:42] Temporary signature saved successfully
+[2025-12-08 20:57:42] Original document path: uploads/requests/REQ-20251208-4639_1765223133.pdf
+[2025-12-08 20:57:42] File extension: pdf
+[2025-12-08 20:57:42] Original document exists and is readable
+[2025-12-08 20:57:42] Processing as PDF file
+[2025-12-08 20:57:42] Creating signed PDF at: uploads/requests/REQ-20251208-4639_1765223133_signed_1765223862.pdf
+[2025-12-08 20:57:50] === Starting signature save process ===
+[2025-12-08 20:57:50] Received data: position_x=26, position_y=166, width=100, height=50
+[2025-12-08 20:57:50] Base64 decoded successfully
+[2025-12-08 20:57:50] Saving temporary signature to: uploads/signatures/temp_sig_1765223870.png
+[2025-12-08 20:57:50] Temporary signature saved successfully
+[2025-12-08 20:57:50] Original document path: uploads/requests/REQ-20251208-4639_1765223133.pdf
+[2025-12-08 20:57:50] File extension: pdf
+[2025-12-08 20:57:50] Original document exists and is readable
+[2025-12-08 20:57:50] Processing as PDF file
+[2025-12-08 20:57:50] Creating signed PDF at: uploads/requests/REQ-20251208-4639_1765223133_signed_1765223870.pdf
